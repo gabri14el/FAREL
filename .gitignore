@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Editor / tooling
+.claude/
+
+# Training outputs
+output_dir/
+finetune_dir/
+
+# Checkpoints: only farel.pth is tracked (via LFS); baseline comparison
+# checkpoints are large, third-party, and not this repo's to host.
+checkpoints/*.pth
+!checkpoints/farel.pth

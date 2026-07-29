@@ -1,0 +1,18 @@
+# Core
+torch
+torchvision
+timm==0.3.2
+numpy
+Pillow
+
+# Pre-training utilities
+tensorboard
+scikit-learn          # kNN monitoring during pre-training (--knn_eval)
+umap-learn[plot]      # optional: UMAP plots during --knn_eval (umap.plot needs the [plot] extras)
+
+# Fine-tuning / evaluation
+torchmetrics
+mlflow
+matplotlib
+seaborn
+pandas
