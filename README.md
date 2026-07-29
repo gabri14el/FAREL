@@ -157,7 +157,7 @@ torchrun --nproc_per_node=4 main_finetune.py \
 
 ## Checkpoints
 
-Pretrained encoder checkpoints under [`checkpoints/`]([checkpoints/](https://utad4-my.sharepoint.com/:f:/g/personal/gabrielc_utad_pt/IgCnHqXFtJ2dQbTcFC3v11d4AUO-vQxTYFxrPAeKsKvqUmA?e=afPjvM)):
+Pretrained encoder checkpoints under [`checkpoints/`](https://utad4-my.sharepoint.com/:f:/g/personal/gabrielc_utad_pt/IgCnHqXFtJ2dQbTcFC3v11d4AUO-vQxTYFxrPAeKsKvqUmA?e=afPjvM):
 
 | File | Method | Backbone | Notes |
 |---|---|---|---|
